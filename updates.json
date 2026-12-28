@@ -1,12 +1,12 @@
 [
   {
-    "name": "beoutQ V9 Shazly v1.2 (Full v3.0)",
+    "name": "beoutQ V9 Shazly v1.3 (v3.0 Fixed)",
     "type": "ota",
-    "version": "v1.2",
+    "version": "v1.3",
     "date": "2026-12-28",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.2/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "aa21cd91df0dc6767b119f19af58cc7f4358ff45e805d03aa01cbb141b92a256",
-    "notes": "• ترقية كاملة إلى قاعدة v3.0\n• إصلاح الشاشة السوداء بين 4K / 1080p / HD / SD\n• دعم ملفات القنوات .chl و .sdx و .db\n• الحفاظ على البوسترين (الحالي والتالي) ومصادر UI3\n• إبقاء التحديثات مربوطة بسيرفرك الخاص"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.3/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "4e231952891c082f828042e7886f3cc00586e94ad78efcc4b4c890bbc51e7a35",
+    "notes": "• إصلاح عرض البوسترين (الحالي والتالي) ومنع التهنيج\n• نسخة كاملة من v3.0 بدون مساس بالصوتيات والترجمة\n• إصلاح الشاشة السوداء بين 4K و 1080p\n• دعم ملفات القنوات .chl و .sdx و .db"
   },
   {
     "name": "picons_transparent.tar",
