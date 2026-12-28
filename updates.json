@@ -1,10 +1,10 @@
 [
   {
-    "name": "V7 (Popups Right + 4 Posters + Per-Sat Num + MPEG2 Fix)",
+    "name": "V8 (4 Posters EPG + Left InfoBar + Top Volume Bar)",
     "type": "ota",
-    "version": "1.7",
-    "date": "2026-12-28",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.7/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "585c122b7928551f82e30c8546265686c9865f4da9580ce6c8e04e6730f4d0b9"
+    "version": "1.8",
+    "date": "2026-12-29",
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.8/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "25b81cfa0f03b87d5d13822932903d44521a35b0d03600b6ca13cb279ade8084"
   }
 ]
