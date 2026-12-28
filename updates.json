@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "name": "Shazly OTA Test v1.0",
+    "type": "ota",
+    "version": "v1.0-test",
+    "date": "2026-12-28",
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.0-test/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "50c1404ae9ec3992e4705f516d02968ba8b66d0acd6cef1e0ba35149b9ae94f6"
+  }
+]
