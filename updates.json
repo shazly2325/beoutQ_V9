@@ -1,11 +1,12 @@
 [
   {
-    "name": "beoutQ V9 Shazly v1.1 (v3.0 Drivers)",
+    "name": "beoutQ V9 Shazly v1.2 (Full v3.0)",
     "type": "ota",
-    "version": "v1.1",
+    "version": "v1.2",
     "date": "2026-12-28",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.1/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "1cb027cfe3919b941281f3eeda7871c7822695a64ce1299c10af2c662810d69c"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v1.2/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "aa21cd91df0dc6767b119f19af58cc7f4358ff45e805d03aa01cbb141b92a256",
+    "notes": "• ترقية كاملة إلى قاعدة v3.0\n• إصلاح الشاشة السوداء بين 4K / 1080p / HD / SD\n• دعم ملفات القنوات .chl و .sdx و .db\n• الحفاظ على البوسترين (الحالي والتالي) ومصادر UI3\n• إبقاء التحديثات مربوطة بسيرفرك الخاص"
   },
   {
     "name": "picons_transparent.tar",
