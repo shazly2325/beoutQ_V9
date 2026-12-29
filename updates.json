@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v2.8 - MPEG2 Hardware Priority & Video Diagnostics",
+    "name": "B9Sat v2.9 - Audio Style Channel List & 9 Rows",
     "type": "ota",
-    "version": "2.8",
+    "version": "2.9",
     "date": "2026-12-29",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v2.8/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "9b5e2cbb13466a94d1beb974784b4aeb85b3c44048df3884743409ee27607e36"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v2.9/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "e4a7ab7ee39e2c575c90547a6e96f86d0fb0d3f543f06f588e100684e6d5372b"
   }
 ]
