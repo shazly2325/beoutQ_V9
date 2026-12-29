@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v3.4 - Mauve InfoBar & Mirrored RTL",
+    "name": "B9Sat v3.5 - Mauve InfoBar & Mirrored RTL",
     "type": "ota",
-    "version": "3.4",
+    "version": "3.5",
     "date": "2026-12-29",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v3.4/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "2c165886756d36602c17f20ec3724ebc0d475352c90b7fbb4d2c61c2257e6c95"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v3.5/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "d9af04846831d30b4bbd762d1e5223a0b3f893c83b4659681b0cd803679ed32b"
   }
 ]
