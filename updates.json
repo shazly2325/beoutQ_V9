@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v3.9 - Fix Inverted Transparency Table & Unified Dark Purple Skin2",
+    "name": "B9Sat v4.0 - Left Purple Skin2, Recall Highlight & Linked Transparency",
     "type": "ota",
-    "version": "3.9",
+    "version": "4.0",
     "date": "2026-12-29",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v3.9/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "4b762893f3b0cb005d77a5dd270b17f2c9002063f1eccb67a210bfcd01f391c7"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.0/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "48db13cac1f722c3d39304c4f698fa1e473dc46917fee0a1665a9e0795f5b9f6"
   }
 ]
