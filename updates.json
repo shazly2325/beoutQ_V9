@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v2.7 - Fix Empty Dish DB & Clean V3.0 Installation",
+    "name": "B9Sat v2.8 - MPEG2 Hardware Priority & Video Diagnostics",
     "type": "ota",
-    "version": "2.7",
+    "version": "2.8",
     "date": "2026-12-29",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v2.7/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "c3d762fb86f054c92e3b2ab3565ba141c6b2d08d27aef755ba9f57d4c2285ca8"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v2.8/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "9b5e2cbb13466a94d1beb974784b4aeb85b3c44048df3884743409ee27607e36"
   }
 ]
