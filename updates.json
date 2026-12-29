@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v2.6 - CrashGuard Diagnostic",
+    "name": "B9Sat v2.7 - Fix Empty Dish DB & Clean V3.0 Installation",
     "type": "ota",
-    "version": "2.6",
+    "version": "2.7",
     "date": "2026-12-29",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v2.6/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "3abc1644b7b31aa5882ebd7f61cc1d3a3828a5dce33155907284f6575d672d91"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v2.7/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "a5a4f46d4bd046a1296c727c7dbb55592d98d886619e664b2d8a3525d0c6b25b"
   }
 ]
