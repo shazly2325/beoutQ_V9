@@ -1,10 +1,10 @@
 [
   {
-    "name": "Maxy Enigma2 InfoBar Theme",
+    "name": "Mauve Gold Unified Theme & Dual Oval Posters",
     "type": "ota",
-    "version": "4.8",
+    "version": "4.9",
     "date": "2026-12-30",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.8/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "b3fe99a01e6611fb91a47b48f589e20d2160b92749be564f7a52889f9eb65261"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.9/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "125e7bafd7d4132c77408e143b20f64932c55f01999cbedb93fc41d2127adf62"
   }
 ]
