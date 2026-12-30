@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v4.7 - English RTL/LTR Fix, Smooth Glide Selection & Submenu Contrast",
+    "name": "Maxy Enigma2 InfoBar Theme",
     "type": "ota",
-    "version": "4.7",
+    "version": "4.8",
     "date": "2026-12-30",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.7/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "f5a1391f09f01b0e638fc76fe6ad5cb3158c973af979e28aaa9476088f6040cc"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.8/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "b3fe99a01e6611fb91a47b48f589e20d2160b92749be564f7a52889f9eb65261"
   }
 ]
