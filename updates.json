@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat V31 Yellow-Orange Selection + Dual Oval Posters",
+    "name": "B9Sat V32 Fix Dual Oval Posters + Recall Bar + Channel List Overlap",
     "type": "ota",
-    "version": "5.2",
+    "version": "5.3",
     "date": "2026-12-30",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v5.2/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "8aa5cccefccf9c241c7154be784df91ea4b04524d3ec9275503e93a9ccda08e9"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v5.3/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "536e0839ac2b3279fda873ff69bb6f5eb305533a2f5b8ef32d5b1b1448c50093"
   }
 ]
