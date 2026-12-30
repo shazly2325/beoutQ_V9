@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v4.4 - IPAudio sget-object Crash Fix & Compact Purple UI",
+    "name": "B9Sat v4.5 - Smart Live/AI Auto-Sync Circle & Compact IPAudio",
     "type": "ota",
-    "version": "4.4",
+    "version": "4.5",
     "date": "2026-12-30",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.4/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "14d62eb4ff6dbff0a5f7efa445ad84fa3318ae340bec8990517caa1ac7cc7a1c"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.5/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "c7efaf43449d04e2bc21043df6ffde25a3dbfbbe9e9402d2c377760623b34078"
   }
 ]
