@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v4.6 - Unified Audio Hub, Top Tabs & Channel Audio Controls",
+    "name": "B9Sat v4.7 - English RTL/LTR Fix, Smooth Glide Selection & Submenu Contrast",
     "type": "ota",
-    "version": "4.6",
+    "version": "4.7",
     "date": "2026-12-30",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.6/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "c379166b6c0492edcc1ff76bd6f861693f0ce478b0a091e98d554807cecfea3d"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v4.7/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "f5a1391f09f01b0e638fc76fe6ad5cb3158c973af979e28aaa9476088f6040cc"
   }
 ]
