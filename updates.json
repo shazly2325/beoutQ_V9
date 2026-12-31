@@ -1,10 +1,10 @@
 [
   {
-    "name": "B9Sat v3.0 Clean Step 1 - Audio Hub Only",
+    "name": "B9Sat v3.0 Pure Step 1 - Audio Hub Only",
     "type": "ota",
-    "version": "5.6",
+    "version": "5.7",
     "date": "2026-12-31",
-    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v5.6/beoutQ_V9_Shazly_OTA.zip",
-    "sha256": "5a2a5701687d475ef10468ebd967fe3e3bfede8df9d430b06c2c9ba18ddc0d20"
+    "url": "https://github.com/shazly2325/beoutQ_V9/releases/download/v5.7/beoutQ_V9_Shazly_OTA.zip",
+    "sha256": "8532021e002ef4620520427db027574371cc37d48bf89da03281e393b2975015"
   }
 ]
